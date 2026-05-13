@@ -4,12 +4,15 @@ import com.senai.reservas_senai.model.Reserva;
 import com.senai.reservas_senai.repository.ReservaRepository;
 import org.apache.catalina.LifecycleState;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+@Service
 public class ReservaService {
 
 
+    @Autowired
     private ReservaRepository repository;
 
     public Reserva salvar(Reserva reserva){
